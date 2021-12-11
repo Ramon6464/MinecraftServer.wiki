@@ -17,12 +17,16 @@ The virtual disk is now visible: \
 
 After the installation, I need to install the proxmox virtual network card driver: \
 ![image](https://user-images.githubusercontent.com/83071509/145690635-9cbff9eb-f416-4125-a05a-f2bf38a5de1c.png)
+![image](https://user-images.githubusercontent.com/83071509/145690667-e27f4096-2664-4bc5-9bd8-25af8fe81e5e.png)
+![image](https://user-images.githubusercontent.com/83071509/145690681-b2714f36-e7bc-4184-a7bc-106f35b92527.png)
 
 After this, the server can successfully connect to the network. \
+
 As a first step, I am updating the Windows server with the latest windows updates.
-<screenshot>
+![image](https://user-images.githubusercontent.com/83071509/145690694-f825714f-2ab8-486c-9dd7-02e54468d467.png)
+
 The server is now fully up to date.
-<screenshot>
+![image](https://user-images.githubusercontent.com/83071509/145690702-3c355a09-f5ec-43d9-9ee9-c72494e1b4bd.png)
 
 # Installing Minecraft prerequisites
 Before running Minecraft, the server must meet the following prerequisites:
