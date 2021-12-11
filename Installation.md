@@ -20,7 +20,7 @@ After the installation, I need to install the proxmox virtual network card drive
 ![image](https://user-images.githubusercontent.com/83071509/145690667-e27f4096-2664-4bc5-9bd8-25af8fe81e5e.png)
 ![image](https://user-images.githubusercontent.com/83071509/145690681-b2714f36-e7bc-4184-a7bc-106f35b92527.png)
 
-After this, the server can successfully connect to the network. \
+After this, the server can successfully connect to the network.
 
 As a first step, I am updating the Windows server with the latest windows updates.
 ![image](https://user-images.githubusercontent.com/83071509/145690694-f825714f-2ab8-486c-9dd7-02e54468d467.png)
