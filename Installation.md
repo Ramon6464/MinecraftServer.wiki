@@ -31,6 +31,6 @@ The server is now fully up to date.
 # Installing Minecraft prerequisites
 Before running Minecraft, the server must meet the following prerequisites:
 * Proper hardware sizing.
-** I had the option to select different VM sizes. I have select the VM with most CPUs.
+ * I had the option to select different VM sizes. I have select the VM with most CPUs.
 * Installing Javascript:
 ** TEST 
